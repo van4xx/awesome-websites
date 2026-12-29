@@ -491,6 +491,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://www.rentvsbuyindia.com](https://www.rentvsbuyindia.com) : Rent vs Buy Calculator for India that helps users make informed housing decisions by comparing the long-term financial costs and benefits of renting versus buying a home based on customizable parameters like loan rates, maintenance costs, and property appreciation.
 * [https://www.replacedbai.com](https://www.replacedbai.com) : Free AI replacement risk score (0-100) for 1,016 occupations, combining O*NET task and skill data with Frey & Osborne automation probabilities. Every job page also links a career-transition guide and pivot plan. :robot:
 * [https://randomwheel.com](https://randomwheel.com/) : Free spinning wheel for picking names, winners or what's for dinner. Add your own options (pictures work too), split a group into teams, or put it on a stream. No sign-up, works in 18 languages.
+* [https://ruletka.life/check/en](https://ruletka.life/check/en) : Test your webcam and microphone locally in a browser without starting a call or recording. Part of an 18+ video chat site.
 
 ## S :
 * [https://studio.stupeflix.com](https://studio.stupeflix.com/) : Make amazing videos in seconds. Just add photos, videos, music, and text.
